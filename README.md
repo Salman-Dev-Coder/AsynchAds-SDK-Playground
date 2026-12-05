@@ -14,7 +14,7 @@ Drop a placement container and the async script anywhere on your page (or serve 
 
 ```html
 <div data-placement-id="YOUR_PLACEMENT_ID" data-asynch-format="card"></div>
-<script src="https://cdn.asynchads.com/content" defer></script>
+<script src="https://cdn.asynchads.com/content.js" defer></script>
 ```
 
 ### Strict Zero-Storage Mode (UK/EU ePrivacy)
